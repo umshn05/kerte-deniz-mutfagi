@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Birimler | Kerte Yönetim Paneli</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/adminlte.min.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-panel="birimler" data-baslik="Birimler">
+<div class="app-wrapper" id="panel">
+<main class="app-main" id="panel-icerik" tabindex="-1">
+<div class="app-content"><div class="container-fluid">
+<ul class="nav nav-tabs mb-3" id="birim-sekme"></ul>
+<form id="birim-form" novalidate>
+<div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Birim sayfası</h2><div class="ms-auto"><a href="#" id="sitede" target="_blank" rel="noopener" class="small">Sitede görüntüleyin</a></div></div><div class="card-body"><div class="row g-3"><div class="col-md-6"><label class="form-label" for="ad">Birim adı (menüde görünür) <span class='text-danger' aria-hidden='true'>*</span></label><input type="text" class="form-control" id="ad" name="ad" required><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-md-6"><label class="form-label" for="baslik">Sayfa başlığı <span class='text-danger' aria-hidden='true'>*</span></label><input type="text" class="form-control" id="baslik" name="baslik" required><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-12"><label class="form-label" for="giris">Giriş paragrafı <span class='text-danger' aria-hidden='true'>*</span></label><textarea class="form-control" id="giris" name="giris"  required rows="3"></textarea><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-12"><label class="form-label" for="paragraflar">Metin</label><textarea class="form-control" id="paragraflar" name="paragraflar"  aria-describedby="paragraflar-y" rows="7"></textarea><div class="form-text" id="paragraflar-y">Paragrafları boş bir satırla ayırın.</div></div></div></div></div><div class="row"><div class="col-lg-6"><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Ekip</h2><div class="ms-auto"></div></div><div class="card-body"><div id="ekip"></div></div></div></div><div class="col-lg-6"><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Öne çıkan rakamlar</h2><div class="ms-auto"></div></div><div class="card-body"><div id="rakamlar"></div></div></div></div></div><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Görseller</h2><div class="ms-auto"></div></div><div class="card-body"><div class="foto-dizi mb-3" id="fotolar"></div><div class="row g-2"><div class="col-md-6"><label class="form-label small" for="yukle">Görsel yükleyin</label><input type="file" class="form-control" id="yukle" name="yukle" accept="image/*" multiple></div><div class="col-md-6"><label class="form-label small" for="kutuphane">ya da kütüphaneden ekleyin</label><select class="form-select" id="kutuphane" name="kutuphane"></select></div></div></div></div><div class="d-flex gap-2 justify-content-end mb-4"><a href="index.html" class="btn btn-outline-secondary">Vazgeçin</a><button type="submit" class="btn btn-pirinc"><i class="bi bi-check2 me-1"></i>Birimi kaydedin</button></div>
+</form>
+</div></div>
+</main>
+</div>
+<script>window.KERTE_KOK = "../";</script>
+<script src="../data/seed.js"></script>
+<script src="../js/veri.js"></script>
+<script src="../js/cizim.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/panel-sayfalar.js"></script>
+<script src="js/adminlte.min.js"></script>
+</body>
+</html>

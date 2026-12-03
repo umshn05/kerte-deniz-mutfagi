@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Kurumsal sayfalar | Kerte Yönetim Paneli</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/adminlte.min.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-panel="sayfalar" data-baslik="Kurumsal sayfalar">
+<div class="app-wrapper" id="panel">
+<main class="app-main" id="panel-icerik" tabindex="-1">
+<div class="app-content"><div class="container-fluid">
+<form id="sayfa-form" novalidate>
+<div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Hakkımızda</h2><div class="ms-auto"><a href="../hakkimizda.html" target="_blank" rel="noopener" class="small">Sitede görüntüleyin</a></div></div><div class="card-body"><div class="row g-3"><div class="col-12"><label class="form-label" for="hkBaslik">Başlık <span class='text-danger' aria-hidden='true'>*</span></label><input type="text" class="form-control" id="hkBaslik" name="hkBaslik" required><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-12"><label class="form-label" for="hkGiris">Giriş <span class='text-danger' aria-hidden='true'>*</span></label><textarea class="form-control" id="hkGiris" name="hkGiris"  required rows="2"></textarea><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-12"><label class="form-label" for="hkMetin">Hikâye</label><textarea class="form-control" id="hkMetin" name="hkMetin"  aria-describedby="hkMetin-y" rows="8"></textarea><div class="form-text" id="hkMetin-y">Paragrafları boş bir satırla ayırın.</div></div><div class="col-12"><p class="form-label">Zaman çizelgesi</p><div id="zaman"></div></div></div></div></div><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Misyon ve vizyon</h2><div class="ms-auto"><a href="../misyon-vizyon.html" target="_blank" rel="noopener" class="small">Sitede görüntüleyin</a></div></div><div class="card-body"><div class="row g-3"><div class="col-md-6"><label class="form-label" for="misyon">Misyonumuz <span class='text-danger' aria-hidden='true'>*</span></label><textarea class="form-control" id="misyon" name="misyon"  rows="4" required></textarea><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-md-6"><label class="form-label" for="vizyon">Vizyonumuz <span class='text-danger' aria-hidden='true'>*</span></label><textarea class="form-control" id="vizyon" name="vizyon"  rows="4" required></textarea><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-12"><p class="form-label">Değerlerimiz</p><div id="degerler"></div></div></div></div></div><div class="d-flex gap-2 justify-content-end mb-4"><a href="index.html" class="btn btn-outline-secondary">Vazgeçin</a><button type="submit" class="btn btn-pirinc"><i class="bi bi-check2 me-1"></i>Değişiklikleri kaydedin</button></div>
+</form>
+</div></div>
+</main>
+</div>
+<script>window.KERTE_KOK = "../";</script>
+<script src="../data/seed.js"></script>
+<script src="../js/veri.js"></script>
+<script src="../js/cizim.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/panel-sayfalar.js"></script>
+<script src="js/adminlte.min.js"></script>
+</body>
+</html>

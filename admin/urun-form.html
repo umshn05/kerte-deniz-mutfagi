@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Yeni tabak ekle | Kerte Yönetim Paneli</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/adminlte.min.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-panel="urun-form" data-baslik="Yeni tabak ekle" data-ust="Menü">
+<div class="app-wrapper" id="panel">
+<main class="app-main" id="panel-icerik" tabindex="-1">
+<div class="app-content"><div class="container-fluid">
+<form id="urun-form" novalidate>
+<div class="row">
+  <div class="col-xl-7">
+<div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Temel bilgiler</h2><div class="ms-auto"></div></div><div class="card-body"><div class="row g-3"><div class="col-md-8"><label class="form-label" for="ad">Tabak adı <span class='text-danger' aria-hidden='true'>*</span></label><input type="text" class="form-control" id="ad" name="ad" required><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-md-4"><label class="form-label" for="fiyat">Fiyat (₺) <span class='text-danger' aria-hidden='true'>*</span></label><input type="number" class="form-control" id="fiyat" name="fiyat" required min="0" step="5"><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-md-6"><label class="form-label" for="kategori">Kategori <span class='text-danger' aria-hidden='true'>*</span></label><select class="form-select" id="kategori" name="kategori" required></select><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-md-6"><label class="form-label" for="porsiyon">Porsiyon</label><input type="text" class="form-control" id="porsiyon" name="porsiyon" aria-describedby="porsiyon-y"><div class="form-text" id="porsiyon-y">ör. 350 g, 2 kişilik</div></div><div class="col-12"><label class="form-label" for="kisa">Kısa açıklama <span class='text-danger' aria-hidden='true'>*</span></label><input type="text" class="form-control" id="kisa" name="kisa" required aria-describedby="kisa-y" maxlength="120"><div class="invalid-feedback">Bu alanı doldurun.</div><div class="form-text" id="kisa-y">Menü kartında ve slider'da görünür. Bir cümle yeterli.</div></div><div class="col-12"><label class="form-label" for="aciklama">Uzun açıklama <span class='text-danger' aria-hidden='true'>*</span></label><textarea class="form-control" id="aciklama" name="aciklama"  rows="4" required aria-describedby="aciklama-y"></textarea><div class="invalid-feedback">Bu alanı doldurun.</div><div class="form-text" id="aciklama-y">Ürün detay sayfasında görünür.</div></div><div class="col-md-6"><label class="form-label" for="ozellikler">Özellikler</label><textarea class="form-control" id="ozellikler" name="ozellikler"  rows="4" aria-describedby="ozellikler-y"></textarea><div class="form-text" id="ozellikler-y">Her satıra bir özellik yazın (ör. Glutensiz).</div></div><div class="col-md-6"><label class="form-label" for="balik">Kullanılan balık</label><select class="form-select" id="balik" name="balik" aria-describedby="balik-y"></select><div class="form-text" id="balik-y">Seçerseniz detay sayfasında rehber kartı ve mevsim bilgisi gösterilir.</div></div><fieldset class="col-12"><legend class="form-label fs-6">Alerjenler</legend><div id="alerjenler"></div></fieldset></div></div></div><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Görseller</h2><div class="ms-auto"></div></div><div class="card-body"><div class="foto-dizi mb-3" id="foto-liste"></div><div class="row g-2"><div class="col-md-6"><label class="form-label small" for="foto-yukle">Bilgisayardan yükleyin</label><input type="file" class="form-control" id="foto-yukle" accept="image/*" multiple></div><div class="col-md-6"><label class="form-label small" for="foto-kutuphane">ya da site kütüphanesinden seçin</label><select class="form-select" id="foto-kutuphane"></select></div></div><p class="form-text mb-0">Yüklenen görseller tarayıcıda 1200 piksele küçültülür. İlk görsel kapak olarak kullanılır.</p></div></div><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Malzemeler</h2><div class="ms-auto"></div></div><div class="card-body"><p class="small text-secondary">Ziyaretçi tabağın fotoğrafının üzerine geldiğinde malzemeler alttan üste doğru tek tek dizilir. <strong>İlk satır en üstte</strong> görünür; renk, malzemenin yanındaki küçük noktadır. Sağdaki önizleme siz yazdıkça güncellenir.</p><div id="katmanlar"></div></div></div>
+  </div>
+  <div class="col-xl-5"><div class="yapiskan">
+<div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Canlı önizleme</h2><div class="ms-auto"></div></div><div class="card-body"><div class="onizleme-sahne"><div id="onizleme" aria-live="off"></div><button type="button" class="btn btn-sm tabak-dugme btn-outline-light" id="onizleme-ac" aria-pressed="false"><i class="bi bi-layers me-1"></i><span>Malzemeleri gösterin</span></button></div></div></div>
+  </div></div>
+</div>
+<div class="d-flex gap-2 justify-content-end mb-4"><a href="urunler.html" class="btn btn-outline-secondary">Vazgeçin</a><button type="submit" class="btn btn-pirinc"><i class="bi bi-check2 me-1"></i>Tabağı kaydedin</button></div>
+</form>
+</div></div>
+</main>
+</div>
+<script>window.KERTE_KOK = "../";</script>
+<script src="../data/seed.js"></script>
+<script src="../js/veri.js"></script>
+<script src="../js/cizim.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/panel-sayfalar.js"></script>
+<script src="js/adminlte.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Yeni tür ekle | Kerte Yönetim Paneli</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/adminlte.min.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-panel="balik-form" data-baslik="Yeni tür ekle" data-ust="Balık rehberi">
+<div class="app-wrapper" id="panel">
+<main class="app-main" id="panel-icerik" tabindex="-1">
+<div class="app-content"><div class="container-fluid">
+<form id="balik-form" novalidate>
+<div class="row">
+  <div class="col-xl-8">
+<div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Tür bilgisi</h2><div class="ms-auto"></div></div><div class="card-body"><div class="row g-3"><div class="col-md-6"><label class="form-label" for="ad">Türkçe adı <span class='text-danger' aria-hidden='true'>*</span></label><input type="text" class="form-control" id="ad" name="ad" required><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-md-6"><label class="form-label" for="latince">Latince adı <span class='text-danger' aria-hidden='true'>*</span></label><input type="text" class="form-control" id="latince" name="latince" required lang="la"><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-md-4"><label class="form-label" for="grup">Grup</label><select class="form-select" id="grup" name="grup"><option value="yuzey">Yüzey balıkları</option><option value="kiyi">Kıyı balıkları</option><option value="dip">Dip balıkları</option><option value="yumusakca">Yumuşakçalar</option></select></div><div class="col-md-4"><label class="form-label" for="derinlik">Yaşadığı derinlik</label><input type="text" class="form-control" id="derinlik" name="derinlik" aria-describedby="derinlik-y"><div class="form-text" id="derinlik-y">ör. 0 – 50 m</div></div><div class="col-md-4"><label class="form-label" for="yag">Yağ oranı</label><input type="text" class="form-control" id="yag" name="yag" aria-describedby="yag-y"><div class="form-text" id="yag-y">Düşük, Orta ya da Yüksek</div></div><div class="col-md-6"><label class="form-label" for="tat">Tat</label><input type="text" class="form-control" id="tat" name="tat"></div><div class="col-md-6"><label class="form-label" for="doku">Doku</label><input type="text" class="form-control" id="doku" name="doku"></div><div class="col-12"><label class="form-label" for="pisirme">Önerilen pişirme</label><input type="text" class="form-control" id="pisirme" name="pisirme" aria-describedby="pisirme-y"><div class="form-text" id="pisirme-y">Virgülle ayırın: Izgara, Buğulama, Tava</div></div><div class="col-12"><label class="form-label" for="bilgi">Genel bilgi <span class='text-danger' aria-hidden='true'>*</span></label><textarea class="form-control" id="bilgi" name="bilgi"  rows="4" required></textarea><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-md-6"><label class="form-label" for="secim">Tezgâhta nasıl seçilir?</label><textarea class="form-control" id="secim" name="secim"  rows="4"></textarea></div><div class="col-md-6"><label class="form-label" for="sorumlu">Sorumlu tüketim notu</label><textarea class="form-control" id="sorumlu" name="sorumlu"  rows="4"></textarea></div></div></div></div><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Mevsim takvimi</h2><div class="ms-auto"></div></div><div class="card-body"><p class="small text-secondary">Ayın üzerine her tıklayışta durum değişir: <span class="ay-acik" style="background:#fff"></span>yok, <span class="ay-acik" style="background:#BFEDE6"></span>bulunur, <span class="ay-acik" style="background:#0E5670"></span>en lezzetli.</p><div class="ay-izgara" id="aylar" role="group" aria-label="Aylara göre mevsim durumu"></div></div></div>
+  </div>
+  <div class="col-xl-4"><div class="yapiskan"><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Rehberdeki fotoğraf</h2><div class="ms-auto"></div></div><div class="card-body"><div class="balik-onizleme mb-2" id="onizleme"></div><button type="button" class="btn btn-sm btn-outline-danger mb-3" id="foto-kaldir">Fotoğrafı kaldırın</button><div class="row g-2 mb-3"><div class="col-12"><label class="form-label small" for="fotoYukle">Fotoğraf yükleyin</label><input type="file" class="form-control" id="fotoYukle" name="fotoYukle" accept="image/*"></div><div class="col-12"><label class="form-label small" for="kutuphane">ya da kütüphaneden seçin</label><select class="form-select" id="kutuphane" name="kutuphane"></select></div></div><p class="small text-secondary mb-2">Fotoğraf yoksa rehberde aşağıdaki şekil ve renkle çizim gösterilir.</p><div class="row g-3"><div class="col-8"><label class="form-label" for="sekil">Gövde şekli</label><select class="form-select" id="sekil" name="sekil"><option value="ince">İnce (hamsi, istavrit)</option><option value="uzun">Uzun (lüfer, levrek)</option><option value="dolgun">Dolgun (çipura, sinarit)</option><option value="kisa">Kısa (barbun, mezgit)</option><option value="yassi">Yassı (kalkan, dil)</option><option value="ahtapot">Ahtapot</option><option value="kalamar">Kalamar</option></select></div><div class="col-4"><label class="form-label" for="renk">Renk</label><input type="color" class="form-control form-control-color w-100" id="renk" name="renk"></div></div></div></div></div></div>
+</div>
+<div class="d-flex gap-2 justify-content-end mb-4"><a href="baliklar.html" class="btn btn-outline-secondary">Vazgeçin</a><button type="submit" class="btn btn-pirinc"><i class="bi bi-check2 me-1"></i>Türü kaydedin</button></div>
+</form>
+</div></div>
+</main>
+</div>
+<script>window.KERTE_KOK = "../";</script>
+<script src="../data/seed.js"></script>
+<script src="../js/veri.js"></script>
+<script src="../js/cizim.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/panel-sayfalar.js"></script>
+<script src="js/adminlte.min.js"></script>
+</body>
+</html>

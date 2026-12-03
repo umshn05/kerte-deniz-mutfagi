@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <title>Kerte Deniz Mutfağı | Kerpe koyunda balık restoranı</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Kandıra'nın Kerpe koyunda, yalnızca mevsiminde ve yerel teknelerden alınan balıkla çalışan deniz mutfağı. Menü, balık rehberi ve rezervasyon.">
+    <meta name="theme-color" content="#0A3D52">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Google Web Fonts: Fraunces (başlık) + Manrope (metin) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+
+    <!-- İkonlar (şablondan) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Şablon kütüphaneleri -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <!-- Şablonun Bootstrap'i ve stili, üstüne Kerte katmanı -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/kerte.css" rel="stylesheet">
+</head>
+
+<body data-sayfa="index" data-derinlik="40">
+    <div id="kerte-header"></div>
+
+    <main id="icerik" tabindex="-1">
+        <!-- Giriş sahnesi (şablonun hero alanının yerine) -->
+        <section class="sahne" aria-labelledby="sahne-baslik">
+            <div class="yildizlar" aria-hidden="true"></div>
+            <div class="ay" aria-hidden="true"></div>
+            <div class="fener" aria-hidden="true"><div class="isik"></div>
+                <svg viewBox="0 0 26 130"><path d="M13 2 L20 14 L6 14 Z" fill="#0E5670"/><rect x="7" y="14" width="12" height="12" fill="#f4e7b0"/>
+                <rect x="5" y="26" width="16" height="3" fill="#0E5670"/><path d="M8 29 L18 29 L21 128 L5 128 Z" fill="#dfe5e1"/>
+                <path d="M7.4 52 L18.6 52 L19.2 66 L6.8 66 Z M6.5 86 L19.5 86 L20.1 100 L5.9 100 Z" fill="#0E5670"/></svg></div>
+            <div class="container position-relative" style="z-index:2">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h1 class="marka-buyuk" id="sahne-baslik" aria-label="Kerte">Kerte</h1>
+                        <p class="slogan">Kerpe koyunda, sabah teknesinden gelen balığı akşam sofranıza getiren deniz mutfağı.</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="rezervasyon.html" class="btn btn-primary py-3 px-4">Masanızı ayırtın</a>
+                            <a href="menu.html" class="btn btn-cizgi py-3 px-4">Menüyü keşfedin</a>
+                        </div>
+                        <p class="alt-bilgi">Kerpe koyu, Kandıra. Salıdan pazara, akşam <strong>17:00</strong>'den itibaren açığız.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="gunun-tabagi" id="gunun-tabagi"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="sahne-dalgalar" aria-hidden="true"><svg viewBox="0 0 2880 200" preserveAspectRatio="none">
+                <path fill="#2c5c66" d="M0 90 Q180 50 360 90 T720 90 T1080 90 T1440 90 T1800 90 T2160 90 T2520 90 T2880 90 V200 H0Z"/>
+                <path fill="#123a44" d="M0 120 Q240 85 480 120 T960 120 T1440 120 T1920 120 T2400 120 T2880 120 V200 H0Z"/>
+                <path fill="#F4F8F7" d="M0 165 Q300 140 600 165 T1200 165 T1800 165 T2400 165 T3000 165 V200 H0Z"/>
+            </svg></div>
+        </section>
+
+        <!-- Ürün tanıtım slider'ı: otomatik ilerler, her slayt ürün detayına gider -->
+        <section class="bolum su-0" aria-labelledby="imza-baslik">
+            <div class="container">
+                <div class="row align-items-end mb-4 g-3">
+                    <div class="col-lg-7">
+                        <h2 class="bolum-baslik" id="imza-baslik">İmza tabaklarımız</h2>
+                        <p class="bolum-giris mb-0">Mutfağımızın en çok sorulan tabakları. Birine tıklayın; malzemelerini, fiyatını ve hangi balıkla yapıldığını görün.</p>
+                    </div>
+                </div>
+                <div id="imzaSlider" class="carousel slide carousel-fade imza-slider" aria-roledescription="slayt gösterisi" aria-label="İmza tabaklar">
+                    <div class="carousel-indicators"></div>
+                    <div class="carousel-inner"></div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#imzaSlider" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Önceki tabak</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#imzaSlider" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Sonraki tabak</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menü kesiti (şablonun sekmeli menü bölümü) -->
+        <section class="bolum su-1" aria-labelledby="menu-baslik">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <div>
+                        <h2 class="bolum-baslik" id="menu-baslik">Menüden</h2>
+                        <p class="bolum-giris mb-0">Menümüz tezgâha göre değişir. Bugün mutfakta olanlar:</p>
+                    </div>
+                    <a href="menu.html" class="btn btn-koyu py-3 px-4">Tüm menüyü görün</a>
+                </div>
+                <ul class="nav kategori-sekme mb-3" id="menu-sekmeler" role="tablist"></ul>
+                <div class="tab-content" id="menu-paneller"></div>
+            </div>
+        </section>
+
+        <!-- Duyurular / fırsatlar / kampanyalar -->
+        <section class="bolum su-2" aria-labelledby="duyuru-baslik">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <div>
+                        <h2 class="bolum-baslik" id="duyuru-baslik">Duyurular ve fırsatlar</h2>
+                        <p class="bolum-giris mb-0">Sezon açılışları, av yasakları, kampanyalar ve etkinlikler. Ayrıntısı için birine tıklayın.</p>
+                    </div>
+                    <a href="duyurular.html" class="btn btn-koyu py-3 px-4">Daha Fazla</a>
+                </div>
+                <div class="duyuru-liste" id="ana-duyurular"></div>
+            </div>
+        </section>
+
+        <!-- Hikâye -->
+        <section class="bolum su-3" aria-labelledby="hikaye-baslik">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-5">
+                        <div class="hikaye-foto">
+                            <img src="img/foto/k/mekan-gunbatimi.jpg" alt="Kerte'nin terasından gün batımında koy manzarası" loading="lazy" width="720" height="1080">
+                            <div class="yil">1987<small>ilk teknenin denize indiği yıl</small></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1">
+                        <h2 class="bolum-baslik" id="hikaye-baslik">Bir teknenin kıyıya çıkışı</h2>
+                        <p class="bolum-giris" id="hikaye-giris"></p>
+                        <p>Adımızı denizcilerin pusulasından aldık: kerte, pusulada yönü gösteren otuz iki birimden biri. "Kertesinde" ise tam yerinde, tam kıvamında demek.</p>
+                        <a href="hakkimizda.html" class="btn btn-koyu py-3 px-4 mt-2">Hikâyemizi okuyun</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bu ay denizde -->
+        <section class="bolum koyu" aria-labelledby="bu-ay-baslik">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <div>
+                        <h2 class="bolum-baslik" id="bu-ay-baslik">Bu ay denizde</h2>
+                        <p class="bolum-giris mb-0">Mevsimi dışında balık pişirmiyoruz. Bu ay tezgâha gelen türler:</p>
+                    </div>
+                    <a href="balik-rehberi.html" class="btn btn-cizgi py-3 px-4">Balık rehberine dalın</a>
+                </div>
+                <div class="row g-4" id="bu-ay-liste"></div>
+            </div>
+        </section>
+
+        <!-- Yorumlar (şablonun testimonial carousel'i) -->
+        <section class="bolum koyu derin" aria-labelledby="yorum-baslik">
+            <div class="container">
+                <h2 class="bolum-baslik mb-5" id="yorum-baslik">Misafirlerimiz ne dedi?</h2>
+                <div class="owl-carousel testimonial-carousel">
+                    <div class="testimonial-item rounded p-4"><p>Panelenmiş kalkanı garson masada anlattı, tezgâhtaki tekne adını bile söyledi. Kalkan yemekten çok bir hikâye dinledik.</p><div class="yorum-ad">Zeynep A.</div><small class="soluk">İzmit</small></div>
+                    <div class="testimonial-item rounded p-4"><p>Közde lüfer kusursuzdu. Gün batımında terasta oturmak için yazın bir daha geleceğiz.</p><div class="yorum-ad">Kerem T.</div><small class="soluk">İstanbul</small></div>
+                    <div class="testimonial-item rounded p-4"><p>Menüde ne yoksa nedenini söylüyorlar: kalkan yasaktaymış. Bu dürüstlüğü çok sevdik, yerine önerdikleri dil harikaydı.</p><div class="yorum-ad">Ayşe ve Mehmet K.</div><small class="soluk">Kandıra</small></div>
+                    <div class="testimonial-item rounded p-4"><p>Annemin doğum gününü özel odada kutladık; tadım menüsünü birlikte hazırladık. Her şey düşündüğümüzden güzeldi.</p><div class="yorum-ad">Elif S.</div><small class="soluk">Kocaeli</small></div>
+                    <div class="testimonial-item rounded p-4"><p>Ayva tatlısı için bile gidilir. Fava ve deniz börülcesi de bugüne kadar yediklerimin en iyisiydi.</p><div class="yorum-ad">Can D.</div><small class="soluk">Sakarya</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rakamlar (şablonun sayaç bölümü) -->
+        <section class="bolum koyu dip" aria-labelledby="rakam-baslik">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <h2 class="bolum-baslik m-0" id="rakam-baslik">Rakamlarla Kerte</h2>
+                    <a href="rakamlarla.html" class="btn btn-cizgi py-3 px-4">Tüm istatistikler ve grafikler</a>
+                </div>
+                <div class="sayac-izgara" id="ana-sayaclar"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="kerte-footer"></div>
+
+    <!-- Şablonun JavaScript kütüphaneleri -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <!-- Kerte: veri, çizim, yerleşim, sayfa -->
+    <script src="data/seed.js"></script>
+    <script src="js/veri.js"></script>
+    <script src="js/cizim.js"></script>
+    <script src="js/tabak.js"></script>
+    <script src="js/yerlesim.js"></script>
+    <script src="js/sayfalar.js"></script>
+
+    <!-- Şablonun ana betiği -->
+    <script src="js/main.js"></script>
+</body>
+</html>

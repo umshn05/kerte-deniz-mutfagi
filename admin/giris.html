@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Giriş | Kerte Yönetim Paneli</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/adminlte.min.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body data-panel="giris">
+<main class="giris-sayfa">
+  <div class="giris-gorsel" role="img" aria-label="Alacakaranlıkta Karadeniz">
+    <div class="yazi"><h2>Kerte Deniz Mutfağı</h2><p>Menüyü, duyuruları, balık rehberini ve gelen mesajları buradan yönetin. Yaptığınız değişiklikler sitede hemen görünür.</p></div>
+  </div>
+  <div class="giris-kutu"><div class="kart">
+    <h1 class="mb-1">Yönetim paneli</h1>
+    <p class="text-secondary mb-4">Devam etmek için giriş yapın.</p>
+    <form id="giris-form" novalidate>
+      <div class="mb-3"><label class="form-label" for="kullanici">Kullanıcı adı</label><input class="form-control form-control-lg" id="kullanici" name="kullanici" autocomplete="username" required></div>
+      <div class="mb-3"><label class="form-label" for="sifre">Şifre</label><input class="form-control form-control-lg" type="password" id="sifre" name="sifre" autocomplete="current-password" required></div>
+      <div class="alert alert-danger py-2" id="giris-hata" role="alert" hidden>Kullanıcı adı ya da şifre hatalı. Aşağıdaki deneme bilgilerini kullanın.</div>
+      <button class="btn btn-primary btn-lg w-100" type="submit">Giriş yapın</button>
+    </form>
+    <div class="demo-bilgi mt-4"><strong>Deneme hesabı.</strong> Kullanıcı adı: <code>yonetici</code>, şifre: <code>kerte2026</code><br><span class="text-secondary">Bu dönem panel yalnızca arayüz olarak çalışır; gerçek kimlik doğrulama 2. dönemde sunucu tarafında yapılacak.</span></div>
+    <p class="mt-4 small"><a href="../index.html"><i class="bi bi-arrow-left"></i> Siteye dönün</a></p>
+  </div></div>
+</main>
+<script>window.KERTE_KOK = "../";</script>
+<script src="../data/seed.js"></script>
+<script src="../js/veri.js"></script>
+<script src="../js/cizim.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/panel-sayfalar.js"></script>
+<script src="js/adminlte.min.js"></script>
+</body>
+</html>

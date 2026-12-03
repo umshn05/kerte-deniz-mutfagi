@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Gösterge paneli | Kerte Yönetim Paneli</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/adminlte.min.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-panel="index" data-baslik="Gösterge paneli">
+<div class="app-wrapper" id="panel">
+<main class="app-main" id="panel-icerik" tabindex="-1">
+<div class="app-content"><div class="container-fluid">
+<div class="row" id="kutular"></div>
+<div id="mevsim-uyari" class="mb-4"></div>
+<div class="row">
+  <div class="col-lg-8"><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Aylık misafir sayısı</h2><div class="ms-auto"><a href="istatistikler.html" class="small">Verileri düzenleyin</a></div></div><div class="card-body"><div class="grafik-kutu"><canvas id="g-panel-misafir" role="img" aria-label="Yıllara göre aylık misafir sayısı çizgi grafiği"></canvas></div></div></div></div>
+  <div class="col-lg-4"><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Kategorilere göre tabak</h2><div class="ms-auto"></div></div><div class="card-body"><div class="grafik-kutu"><canvas id="g-panel-kategori" role="img" aria-label="Kategori başına tabak sayısı çubuk grafiği"></canvas></div></div></div></div>
+</div>
+<div class="row">
+  <div class="col-lg-6"><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Son şikayet ve öneriler</h2><div class="ms-auto"><a href="mesajlar.html" class="small">Tümü</a></div></div><div class="card-body"><div class="table-responsive"><table class="table table-sm mb-0"><thead><tr><th scope="col">Durum</th><th scope="col">Konu</th><th scope="col">Tarih</th></tr></thead><tbody id="son-mesajlar"></tbody></table></div></div></div></div>
+  <div class="col-lg-6"><div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Son rezervasyonlar</h2><div class="ms-auto"><a href="rezervasyonlar.html" class="small">Tümü</a></div></div><div class="card-body"><div class="table-responsive"><table class="table table-sm mb-0"><thead><tr><th scope="col">Durum</th><th scope="col">Misafir</th><th scope="col">Zaman</th></tr></thead><tbody id="son-rez"></tbody></table></div></div></div></div>
+</div>
+<div class="card mb-4 "><div class="card-header d-flex align-items-center"><h2 class="card-title fs-6 mb-0">Bu ay mevsiminde olan balıklar</h2><div class="ms-auto"></div></div><div class="card-body"><p class="small text-secondary">Koyu etiketler bu ayın en lezzetli türleri. Takvim, Balık rehberi bölümündeki ay seçimlerinden hesaplanır.</p><div id="mevsimde"></div></div></div>
+</div></div>
+</main>
+</div>
+<script>window.KERTE_KOK = "../";</script>
+<script src="../data/seed.js"></script>
+<script src="../js/veri.js"></script>
+<script src="../js/cizim.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/panel-sayfalar.js"></script>
+<script src="js/adminlte.min.js"></script>
+</body>
+</html>

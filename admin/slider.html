@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Ana sayfa slider'ı | Kerte Yönetim Paneli</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/adminlte.min.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-panel="slider" data-baslik="Ana sayfa slider'ı">
+<div class="app-wrapper" id="panel">
+<main class="app-main" id="panel-icerik" tabindex="-1">
+<div class="app-content"><div class="container-fluid">
+<div class="d-flex mb-3"><p class="text-secondary mb-0 me-3">Slider ana sayfada otomatik döner. Sırayı oklarla değiştirin; gizlenen slaytlar sitede gösterilmez.</p><button class="btn btn-pirinc ms-auto text-nowrap" id="yeni"><i class="bi bi-plus-lg me-1"></i>Slayt ekleyin</button></div>
+<div id="uyari"></div>
+<div class="card mb-4"><div class="card-body p-0"><div class="table-responsive"><table class="table table-hover mb-0"><thead><tr><th scope="col">Sıra</th><th scope="col">Görsel</th><th scope="col">Başlık</th><th scope="col">Tabak</th><th scope="col">Durum</th><th scope="col" class="text-end">İşlemler</th></tr></thead><tbody id="liste"></tbody></table></div></div></div>
+<div class="modal fade" id="sl-modal" tabindex="-1" aria-labelledby="sl-baslik" aria-hidden="true"><div class="modal-dialog modal-lg"><form class="modal-content" id="sl-form" novalidate>
+<div class="modal-header"><h2 class="modal-title fs-5" id="sl-baslik">Slayt</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button></div>
+<div class="modal-body"><div class="row g-3"><div class="col-md-7"><div class="row g-3"><div class="col-12"><label class="form-label" for="urun">Bağlı tabak <span class='text-danger' aria-hidden='true'>*</span></label><select class="form-select" id="urun" name="urun" required aria-describedby="urun-y"></select><div class="invalid-feedback">Bu alanı doldurun.</div><div class="form-text" id="urun-y">Slayta tıklayan ziyaretçi bu tabağın detay sayfasına gider.</div></div><div class="col-12"><label class="form-label" for="baslik">Slayt başlığı <span class='text-danger' aria-hidden='true'>*</span></label><input type="text" class="form-control" id="baslik" name="baslik" required><div class="invalid-feedback">Bu alanı doldurun.</div></div><div class="col-12"><label class="form-label" for="altMetin">Alt metin</label><textarea class="form-control" id="altMetin" name="altMetin"  rows="2"></textarea></div><div class="col-12"><label class="form-label" for="foto">Görsel <span class='text-danger' aria-hidden='true'>*</span></label><select class="form-select" id="foto" name="foto" required></select><div class="invalid-feedback">Bu alanı doldurun.</div></div>
+<div class="col-12"><label class="form-label small" for="sl-yukle">ya da yeni görsel yükleyin</label><input type="file" class="form-control" id="sl-yukle" accept="image/*"></div></div></div>
+<div class="col-md-5"><p class="form-label">Önizleme</p><img id="sl-onizleme" src="" alt="Seçilen slayt görseli" class="img-fluid rounded" style="aspect-ratio:4/3;object-fit:cover;width:100%"></div></div></div>
+<div class="modal-footer"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Vazgeçin</button><button type="submit" class="btn btn-pirinc">Slaytı kaydedin</button></div>
+</form></div></div>
+</div></div>
+</main>
+</div>
+<script>window.KERTE_KOK = "../";</script>
+<script src="../data/seed.js"></script>
+<script src="../js/veri.js"></script>
+<script src="../js/cizim.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/panel-sayfalar.js"></script>
+<script src="js/adminlte.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <title>Rezervasyon | Kerte Deniz Mutfağı</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Kerte'de masa ayırtın: tarih, saat, kişi sayısı ve oturma alanı seçin.">
+    <meta name="theme-color" content="#0A3D52">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Google Web Fonts: Fraunces (başlık) + Manrope (metin) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+
+    <!-- İkonlar (şablondan) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Şablon kütüphaneleri -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Şablonun Bootstrap'i ve stili, üstüne Kerte katmanı -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/kerte.css" rel="stylesheet">
+</head>
+
+<body data-sayfa="rezervasyon" data-baslik="Rezervasyon" data-aciklama="Masanızı ayırtın; onay için sizi arayalım. 12 kişiden kalabalık sofralar için Özel Davetler birimimize yazın.">
+    <div id="kerte-header"></div>
+    <div id="kerte-sayfa-basi"></div>
+    <main id="icerik" tabindex="-1">
+        <section class="bolum su-0">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-8">
+                        <div class="form-kutu">
+                            <form id="rez-form" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6"><label class="form-label" for="r-ad">Adınız soyadınız</label><input class="form-control" id="r-ad" name="ad" autocomplete="name" required><div class="invalid-feedback">Adınızı yazın.</div></div>
+                                    <div class="col-md-6"><label class="form-label" for="r-tel">Telefon</label><input class="form-control" id="r-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required placeholder="05xx xxx xx xx…"><div class="invalid-feedback">Onay için arayabileceğimiz bir numara yazın.</div></div>
+                                    <div class="col-md-6"><label class="form-label" for="r-eposta">E-posta <span class="soluk fw-normal">(isteğe bağlı)</span></label><input class="form-control" id="r-eposta" name="eposta" type="email" autocomplete="email" spellcheck="false"></div>
+                                    <div class="col-md-6"><label class="form-label" for="r-tarih">Tarih</label><input class="form-control" id="r-tarih" name="tarih" type="date" required><div class="invalid-feedback">Bugün ya da ileri bir tarih seçin.</div></div>
+                                    <div class="col-md-4"><label class="form-label" for="r-saat">Saat</label><select class="form-select" id="r-saat" name="saat" required><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option><option>22:30</option><option>23:00</option><option>23:30</option></select></div>
+                                    <div class="col-md-4"><label class="form-label" for="r-kisi">Kişi sayısı</label><select class="form-select" id="r-kisi" name="kisi"><option value="1">1 kişi</option><option value="2" selected>2 kişi</option><option value="3">3 kişi</option><option value="4">4 kişi</option><option value="5">5 kişi</option><option value="6">6 kişi</option><option value="7">7 kişi</option><option value="8">8 kişi</option><option value="9">9 kişi</option><option value="10">10 kişi</option><option value="11">11 kişi</option><option value="12">12 kişi</option></select></div>
+                                    <div class="col-md-4"><label class="form-label" for="r-alan">Oturma alanı</label><select class="form-select" id="r-alan" name="alan"><option>Fark etmez</option><option>Teras (koya bakan)</option><option>Kış bahçesi</option><option>Bar tezgâhı</option></select></div>
+                                    <div class="col-12"><label class="form-label" for="r-not">Notunuz <span class="soluk fw-normal">(isteğe bağlı)</span></label><textarea class="form-control" id="r-not" name="not" rows="3" placeholder="Doğum günü, alerji, bebek sandalyesi…"></textarea></div>
+                                    <div class="col-12"><button class="btn btn-primary py-3 px-5" type="submit">Rezervasyon talebini gönderin</button></div>
+                                </div>
+                            </form>
+                            <div class="gonderildi" id="rez-sonuc" tabindex="-1" role="status" aria-live="polite">
+                                <h2 class="h2"><i class="bi bi-calendar-check me-2" style="color:var(--deniz-cami)" aria-hidden="true"></i>Talebiniz alındı</h2>
+                                <p id="rez-sonuc-metin"></p>
+                                <a class="btn btn-koyu" href="menu.html">Bu arada menüye göz atın</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <h2 class="h3">Bilmeniz gerekenler</h2>
+                        <ul class="ozellik-listesi">
+                            <li>Rezervasyonlar en az 2 saat önceden alınır.</li>
+                            <li>Masanızı 20 dakika tutuyoruz.</li>
+                            <li>Teras, hava koşullarına göre ekim ile nisan arasında kapalı olabilir.</li>
+                            <li>12 kişiden kalabalık gruplar için <a href="birim-davetler.html">Özel Davetler</a> birimimize yazın.</li>
+                        </ul>
+                        <img src="img/foto/k/fener-masa.jpg" alt="Deniz kenarında kurulmuş, fenere bakan bir akşam masası" class="w-100 mt-3" style="border-radius:3px" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="kerte-footer"></div>
+
+    <!-- Şablonun JavaScript kütüphaneleri -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Kerte: veri, çizim, yerleşim, sayfa -->
+    <script src="data/seed.js"></script>
+    <script src="js/veri.js"></script>
+    <script src="js/cizim.js"></script>
+    <script src="js/tabak.js"></script>
+    <script src="js/yerlesim.js"></script>
+    <script src="js/sayfalar.js"></script>
+
+    <!-- Şablonun ana betiği -->
+    <script src="js/main.js"></script>
+</body>
+</html>
